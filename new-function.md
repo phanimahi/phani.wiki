@@ -1,1 +1,1 @@
-[how to set-up](how to install)
+[how to set up](how to install)
