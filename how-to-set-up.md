@@ -7,16 +7,11 @@ http://github.com - automatic!
 [GitHub](http://github.com)
 
 [stackoverflow](http://www.stackoverflow.com)
-I think you should use an
-```<addr>
-import time
-time = time.time()
-print time```
-import ast
-def foobar():
-   time = time.time()
-   print datetime.datetime.now()
- element here instead.
+
+
+`addr>`
+_You **can** combine them_
+
 As Kanye West said:
 
 > We're **living** the future so
