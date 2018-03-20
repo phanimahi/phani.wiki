@@ -1,6 +1,6 @@
 # Hello this is for the functions
 *hai*
-**This text will be bold**
+*******This text will be bold*******
 __This will also be bold__
 
 http://github.com - automatic!
@@ -9,7 +9,8 @@ http://github.com - automatic!
 [stackoverflow](http://www.stackoverflow.com)
 
 
-`addr>`
+```<addr>
+```
 _You **can** combine them_
 
 As Kanye West said:
