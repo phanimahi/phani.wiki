@@ -11,8 +11,13 @@ I think you should use an
 ```<addr>
 import time
 time = time.time()
-print time``` element here instead.
+print time```
+import ast
+def foobar():
+   time = time.time()
+   print datetime.datetime.now()
+ element here instead.
 As Kanye West said:
 
-> We're living the future so
+> We're **living** the future so
 > the present is our past.
