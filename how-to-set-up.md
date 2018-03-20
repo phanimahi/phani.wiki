@@ -5,7 +5,7 @@ __This will also be bold__
 
 http://github.com - automatic!
 [GitHub](http://github.com)
-
+[output](new function)
 [stackoverflow](http://www.stackoverflow.com)
 
 
