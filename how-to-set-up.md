@@ -8,7 +8,10 @@ http://github.com - automatic!
 
 [stackoverflow](http://www.stackoverflow.com)
 I think you should use an
-`<addr>` element here instead.
+```<addr>
+import time
+time = time.time()
+print time``` element here instead.
 As Kanye West said:
 
 > We're living the future so
