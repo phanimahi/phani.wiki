@@ -1,2 +1,14 @@
-#Hello this is for the functions
+# Hello this is for the functions
 *hai*
+**This text will be bold**
+__This will also be bold__
+
+http://github.com - automatic!
+[GitHub](http://github.com)
+
+I think you should use an
+`<addr>` element here instead.
+As Kanye West said:
+
+> We're living the future so
+> the present is our past.
